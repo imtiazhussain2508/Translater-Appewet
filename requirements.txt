@@ -1,0 +1,6 @@
+streamlit
+numpy
+plotly
+pyvista
+pyvistaqt
+vtk
